@@ -1,0 +1,3 @@
+model,test_rows,MAE_units_hr,RMSE_units_hr
+Mechanical baseline,20000,113.67776263150606,130.71860273539087
+Mechanical + network,20000,113.6683905373029,130.71083252153124

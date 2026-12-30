@@ -1,0 +1,48 @@
+{
+  "audit": {
+    "source_rows": 100000,
+    "invalid_rows": 0,
+    "duplicate_rows": 0,
+    "excluded_rows": 0,
+    "retained_rows": 100000,
+    "repeated_timestamps": 1440,
+    "repeated_machine_timestamps": 28
+  },
+  "sha256": "060052a2975034c1d424fdf50089e6d94a5db736eb85f35cda0e0b907ff988af",
+  "reference_limits": {
+    "Network_Latency_ms": [
+      17.474,
+      33.653
+    ],
+    "Packet_Loss_%": [
+      1.658,
+      3.325
+    ]
+  },
+  "kpis": {
+    "stability_index": 32.79806486762623,
+    "latency_sensitivity_pp_per_ms": -0.0033227437174450443,
+    "packet_loss_impact_ratio": 0.99229668510384,
+    "network_efficiency_spearman": 0.000805192135020243
+  },
+  "model_fit": [
+    {
+      "outcome": "Production_Speed_units_per_hr",
+      "r_squared": 0.0008258043899819212
+    },
+    {
+      "outcome": "High_Efficiency",
+      "r_squared": 0.0004753132877581834
+    },
+    {
+      "outcome": "Error_Rate_%",
+      "r_squared": 0.0004973660599331131
+    },
+    {
+      "outcome": "Quality_Control_Defect_Rate_%",
+      "r_squared": 0.0006315495814165351
+    }
+  ],
+  "date_start": "2025-01-01 00:00:00",
+  "date_end": "2025-03-10 10:39:00"
+}

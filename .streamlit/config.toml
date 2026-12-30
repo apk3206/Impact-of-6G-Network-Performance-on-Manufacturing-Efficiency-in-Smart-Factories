@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+primaryColor = "#0C8068"
+backgroundColor = "#080F1D"
+secondaryBackgroundColor = "#101C2D"
+textColor = "#E5EDF7"
+font = "sans-serif"
+linkColor = "#53E0BD"
+borderColor = "#293D52"
+baseRadius = "12px"
+paddingTop = "1.4rem"
+metricValueFontSize = "1.8rem"
+headingFontWeights = [750, 650, 600, 600, 600, 600]
+chartCategoricalColors = ["#53E0BD", "#7BAEFF", "#F4C56A", "#EC8296"]
+[server]
+headless = true
+[browser]
+gatherUsageStats = false

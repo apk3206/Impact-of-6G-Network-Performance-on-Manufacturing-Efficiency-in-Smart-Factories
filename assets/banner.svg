@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Factory Signal. Connectivity-first manufacturing analytics.">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080f1d"/><stop offset="1" stop-color="#18374a"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#416078" stroke-opacity=".22"/></pattern></defs>
+<rect width="1200" height="340" rx="20" fill="url(#bg)"/><rect width="1200" height="340" rx="20" fill="url(#grid)"/>
+<text x="65" y="72" fill="#53e0bd" font-family="Arial,sans-serif" font-size="13" letter-spacing="4">SMART MANUFACTURING / 6G RESEARCH</text>
+<text x="62" y="165" fill="#f0f5fc" font-family="Arial,sans-serif" font-size="66" font-weight="700">Factory Signal</text>
+<text x="65" y="213" fill="#bccbde" font-family="Arial,sans-serif" font-size="23">Every millisecond. Every manufacturing decision.</text>
+<text x="65" y="287" fill="#83a2b9" font-family="Arial,sans-serif" font-size="15">100,000 OBSERVATIONS / 50 MACHINES / TRANSPARENT METHODS</text>
+<path d="M880 240V120l55 30v-30l55 30v-30l55 30v90z" fill="none" stroke="#53e0bd" stroke-width="3"/>
+<path d="M945 95q40-40 80 0M960 110q25-25 50 0" stroke="#7baeff" stroke-width="3" fill="none"/>
+<g fill="#53e0bd"><rect x="905" y="185" width="20" height="25"/><rect x="950" y="185" width="20" height="25"/><rect x="995" y="185" width="20" height="25"/></g></svg>
