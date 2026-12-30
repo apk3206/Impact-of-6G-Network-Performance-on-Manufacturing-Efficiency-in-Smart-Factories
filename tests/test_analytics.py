@@ -1,8 +1,12 @@
 from io import StringIO
+import hashlib
 import numpy as np
 import pandas as pd
 import pytest
 from src.analytics import *
+
+def test_source_bytes_match_supplied_file():
+    assert hashlib.sha256((ROOT/'data/Group_Manufacturing.csv').read_bytes()).hexdigest() == '060052a2975034c1d424fdf50089e6d94a5db736eb85f35cda0e0b907ff988af'
 
 def test_source_integrity_and_dates():
     df, audit = load_data()

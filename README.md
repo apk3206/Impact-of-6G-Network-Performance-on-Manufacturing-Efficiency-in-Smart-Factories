@@ -25,6 +25,8 @@
 
 Filter by date window, time of day, machine, operation mode, efficiency class and network quality. Upload a compatible CSV, inspect the validation audit, and download filtered observations or the research deliverables.
 
+![Factory Signal dashboard showing network trends, quality bands and filters](assets/dashboard-preview.png)
+
 ## What the supplied data says
 
 - **77.825%** of observations are labelled Low efficiency; **2.986%** are High.
